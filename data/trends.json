@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "top_skills": [
-    {
-      "skill": "python",
-      "count": 10
-    },
     {
       "skill": "backend",
       "count": 6
@@ -18,10 +14,6 @@
       "count": 2
     },
     {
-      "skill": "java",
-      "count": 2
-    },
-    {
       "skill": "sql",
       "count": 1
     },
@@ -30,11 +22,7 @@
       "count": 1
     },
     {
-      "skill": "react",
-      "count": 1
-    },
-    {
-      "skill": "git",
+      "skill": "java",
       "count": 1
     }
   ],
@@ -42,55 +30,46 @@
     {
       "skill": "full stack",
       "count": 2
-    },
-    {
-      "skill": "react",
-      "count": 1
     }
   ],
   "domains": [
     {
       "domain": "general",
-      "count": 45
-    },
-    {
-      "domain": "ml",
-      "count": 18
+      "count": 37
     },
     {
       "domain": "software",
-      "count": 10
-    },
-    {
-      "domain": "python",
-      "count": 10
-    },
-    {
-      "domain": "data",
-      "count": 8
+      "count": 15
     },
     {
       "domain": "backend",
       "count": 6
     },
     {
-      "domain": "java",
+      "domain": "ml",
       "count": 4
+    },
+    {
+      "domain": "data",
+      "count": 3
+    },
+    {
+      "domain": "java",
+      "count": 3
     },
     {
       "domain": "fullstack",
       "count": 2
     },
     {
-      "domain": "dataeng",
+      "domain": "python",
       "count": 1
     }
   ],
   "sources": {
-    "LinkedIn": 43,
+    "LinkedIn": 22,
     "Internshala": 28,
-    "Remotive": 4,
-    "Freshersworld": 15,
-    "Unstop": 14
+    "Unstop": 18,
+    "Remotive": 3
   }
 }
